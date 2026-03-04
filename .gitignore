@@ -1,0 +1,12 @@
+# Ignore large APK files
+*.apk
+*.idsig
+
+# Ignore temporary build files
+build/
+bin/
+gen/
+*.log
+
+# Ignore OS-specific files
+.DS_Store
